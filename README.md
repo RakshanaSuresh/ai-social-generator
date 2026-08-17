@@ -1,3 +1,27 @@
+🤖 AI Social Media Content Generator
+
+An AI-powered web application that helps content creators
+turn a single topic or video transcript into a complete
+social-media publishing package.
+
+Features
+────────
+🎯 AI Titles
+📝 Captions
+#️⃣ Hashtags
+🔍 SEO Keywords
+📄 Meta Description
+📋 Copy Content
+
+Technologies
+────────────
+React
+Vite
+Node.js
+Express
+Axios
+OpenAI API
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
